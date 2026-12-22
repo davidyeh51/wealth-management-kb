@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>財富管理知識庫｜家庭團隊共享・麥肯錫 10 分鐘簡報</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-badge">財</div>
+        <div>
+          <div class="brand-title">財富管理知識庫</div>
+          <div class="brand-sub">自己與家庭團隊共享｜一書一簡報・可擴充知識門戶</div>
+        </div>
+      </a>
+      <div class="topbar-actions" id="auth-status-slot">
+        <button type="button" class="btn btn-primary btn-sm" id="btn-open-login">Google 帳號登入</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="hero-kicker">McKinsey Pyramid Principle · Family Wealth OS</span>
+      <h1>以「買生意」思維打造家庭長期複利知識庫</h1>
+      <p>
+        每一本財富經典皆依循麥肯錫金字塔原理濃縮為 <strong>10 分鐘完整簡報</strong>，搭配原創重繪 SVG 圖解、全域關鍵字即時檢索與家庭共讀筆記，並透過 Google 帳號區分管理者與一般成員。
+      </p>
+      <div class="hero-stats">
+        <div class="stat-box">
+          <div class="stat-val" id="stat-published">1</div>
+          <div class="stat-lbl">已上線書籍簡報</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="stat-planned">4</div>
+          <div class="stat-lbl">預留擴充書位</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="stat-slides">15</div>
+          <div class="stat-lbl">結構化投影片</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="stat-svgs">7</div>
+          <div class="stat-lbl">原創重繪 SVG</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Global Keyword Search -->
+    <section class="search-panel" aria-label="全域關鍵字搜尋">
+      <div class="search-row">
+        <input
+          type="search"
+          id="kb-search-input"
+          class="search-input"
+          placeholder="搜尋跨書簡報內容：例如「安全邊際」、「12條準則」、「蘋果」、「集中投資」、「金錢心智」…"
+        />
+        <button type="button" class="btn btn-outline" id="kb-search-clear">清除</button>
+      </div>
+      <div class="search-hints">
+        <span>熱門關鍵字：</span>
+        <button type="button" class="chip" data-quick-query="12條準則">12條準則</button>
+        <button type="button" class="chip" data-quick-query="安全邊際">安全邊際</button>
+        <button type="button" class="chip" data-quick-query="股東盈餘">股東盈餘</button>
+        <button type="button" class="chip" data-quick-query="蘋果">蘋果</button>
+        <button type="button" class="chip" data-quick-query="集中投資">集中投資</button>
+        <button type="button" class="chip" data-quick-query="金錢心智">金錢心智</button>
+      </div>
+      <div id="kb-search-results" class="search-results hidden"></div>
+    </section>
+
+    <!-- Books & Meeting Decks -->
+    <section>
+      <div class="section-head">
+        <div>
+          <h2>各次會議簡報書庫（一書一單元・可擴充框架）</h2>
+          <p>點擊已上線卡片即可進入完整 10 分鐘互動簡報；未來新增書籍只需擴充 <code>data/books.json</code> 與 Supabase <code>wmkb_books</code>。</p>
+        </div>
+        <div class="tag-row" id="category-filters" style="margin-bottom:0;"></div>
+      </div>
+      <div class="book-grid" id="book-grid"></div>
+    </section>
+
+    <!-- Admin Panel (Visible only to admin: davidyeh51@gmail.com) -->
+    <section class="admin-panel hidden" id="admin-panel-section">
+      <div class="section-head" style="margin-bottom:8px;">
+        <div>
+          <h2>管理者中心（僅 <code>davidyeh51@gmail.com</code> 可見）</h2>
+          <p>管理家庭團隊成員權限，其餘 Google 登入者預設為一般使用者（<code>user</code>）。資料同步至 Supabase <code>wmkb_members</code>。</p>
+        </div>
+      </div>
+      <form id="admin-add-member-form" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
+        <input type="email" id="member-email-input" class="search-input" style="max-width:260px;padding:8px 12px;" placeholder="成員 Google Email" required />
+        <input type="text" id="member-name-input" class="search-input" style="max-width:180px;padding:8px 12px;" placeholder="顯示名稱" required />
+        <select id="member-role-select" class="search-input" style="max-width:130px;padding:8px 10px;">
+          <option value="user">使用者</option>
+          <option value="admin">管理者</option>
+        </select>
+        <button type="submit" class="btn btn-navy btn-sm">新增／更新成員</button>
+      </form>
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>Google Email</th>
+            <th>名稱</th>
+            <th>角色</th>
+            <th>狀態</th>
+          </tr>
+        </thead>
+        <tbody id="admin-members-tbody">
+          <tr>
+            <td>davidyeh51@gmail.com</td>
+            <td>大衛（管理者）</td>
+            <td><span class="role-badge admin">管理者</span></td>
+            <td>啟用</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- Google Auth Modal -->
+  <div class="modal-backdrop hidden" id="auth-modal">
+    <div class="modal-card">
+      <h3>Google 帳號登入</h3>
+      <p>
+        本知識庫供自己與家庭團隊成員共享。主管理者為 <strong>davidyeh51@gmail.com</strong>，其他登入帳號自動視為一般使用者。
+      </p>
+      <div id="gis-button-wrap" style="min-height:46px;display:flex;justify-content:center;margin:14px 0;"></div>
+      <div style="text-align:center;margin:10px 0;">
+        <button type="button" class="btn btn-outline btn-sm" onclick="window.WMKB_AUTH.signInWithSupabaseOAuth()">
+          改用 Supabase Google OAuth 登入
+        </button>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:12px;color:#64748B;">
+        <span>僅使用公開 Client Key，符合 RLS 安全規範</span>
+        <button type="button" class="btn btn-outline btn-sm" onclick="window.WMKB_AUTH.closeAuthModal()">關閉</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    財富管理知識庫（wealth-management-kb）｜GitHub Pages × Supabase RLS｜主管理者：davidyeh51@gmail.com
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/portal.js"></script>
+</body>
+</html>

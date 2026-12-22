@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+  <rect width="960" height="400" rx="12" fill="#F8FAFC"/>
+  <text x="48" y="42" font-size="18" font-weight="700" fill="#0B1F3A">三大投資導師融合模型：巴菲特如何超越單一學派</text>
+  <text x="48" y="64" font-size="12" fill="#64748B">來源：第 2 章｜巴菲特將自己定義為「85% 格雷厄姆 + 15% 費雪」，並受芒格深度升級</text>
+
+  <!-- Mentor 1 -->
+  <rect x="48" y="92" width="268" height="176" rx="10" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="1.5"/>
+  <rect x="48" y="92" width="268" height="38" rx="10" fill="#0B1F3A"/>
+  <rect x="48" y="118" width="268" height="12" fill="#0B1F3A"/>
+  <text x="182" y="116" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">本傑明·格雷厄姆（定量基石）</text>
+  <text x="66" y="158" font-size="12" fill="#334155">• <tspan font-weight="700">內在價值</tspan>：公司真實經濟價值</text>
+  <text x="66" y="182" font-size="12" fill="#334155">• <tspan font-weight="700">安全邊際</tspan>：折價買入提供下檔保護</text>
+  <text x="66" y="206" font-size="12" fill="#334155">• <tspan font-weight="700">市場先生</tspan>：利用情緒而非被情緒控制</text>
+  <text x="66" y="236" font-size="11" fill="#64748B">代表作：《聰明的投資者》《證券分析》</text>
+  <text x="66" y="255" font-size="11" font-weight="600" fill="#C88A2E">限制：偏重廉價資產，忽略長期成長品質</text>
+
+  <!-- Mentor 2 -->
+  <rect x="346" y="92" width="268" height="176" rx="10" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="346" y="92" width="268" height="38" rx="10" fill="#1E3A5F"/>
+  <rect x="346" y="118" width="268" height="12" fill="#1E3A5F"/>
+  <text x="480" y="116" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">菲利普·費雪（質化成長）</text>
+  <text x="364" y="158" font-size="12" fill="#334155">• <tspan font-weight="700">卓越企業</tspan>：買入並長期持有成長股</text>
+  <text x="364" y="182" font-size="12" fill="#334155">• <tspan font-weight="700">閒聊法</tspan>：訪談客戶、競爭者與員工</text>
+  <text x="364" y="206" font-size="12" fill="#334155">• <tspan font-weight="700">集中持股</tspan>：不超過 10 家優質公司</text>
+  <text x="364" y="236" font-size="11" fill="#64748B">代表作：《怎樣選擇成長股》</text>
+  <text x="364" y="255" font-size="11" font-weight="600" fill="#0F766E">貢獻：補強管理層、研發與銷售護城河</text>
+
+  <!-- Mentor 3 -->
+  <rect x="644" y="92" width="268" height="176" rx="10" fill="#FFFFFF" stroke="#C88A2E" stroke-width="1.5"/>
+  <rect x="644" y="92" width="268" height="38" rx="10" fill="#C88A2E"/>
+  <rect x="644" y="118" width="268" height="12" fill="#C88A2E"/>
+  <text x="778" y="116" text-anchor="middle" font-size="13.5" font-weight="700" fill="#FFFFFF">查理·芒格（思維升級）</text>
+  <text x="662" y="158" font-size="12" fill="#334155">• <tspan font-weight="700">合理價格</tspan>：買偉大企業勝於廉價平庸</text>
+  <text x="662" y="182" font-size="12" fill="#334155">• <tspan font-weight="700">跨學科模型</tspan>：數學·歷史·心理·商業法</text>
+  <text x="662" y="206" font-size="12" fill="#334155">• <tspan font-weight="700">誤判心理學</tspan>：避開系統性認知偏誤</text>
+  <text x="662" y="236" font-size="11" fill="#64748B">影響：1959 相識，1978 共治伯克希爾</text>
+  <text x="662" y="255" font-size="11" font-weight="600" fill="#92400E">貢獻：推動「菸蒂股」轉向「護城河複利」</text>
+
+  <!-- Converging arrows -->
+  <path d="M182 268 L182 292 L480 292 L480 308" fill="none" stroke="#94A3B8" stroke-width="2.5"/>
+  <path d="M480 268 L480 308" fill="none" stroke="#94A3B8" stroke-width="2.5"/>
+  <path d="M778 268 L778 292 L480 292 L480 308" fill="none" stroke="#94A3B8" stroke-width="2.5"/>
+  <polygon points="474,304 486,304 480,314" fill="#C88A2E"/>
+
+  <!-- Result -->
+  <rect x="130" y="316" width="700" height="60" rx="10" fill="#0B1F3A"/>
+  <text x="480" y="342" text-anchor="middle" font-size="14.5" font-weight="700" fill="#FDE68A">巴菲特之道（以業務為導向的價值投資）</text>
+  <text x="480" y="363" text-anchor="middle" font-size="12" fill="#E2E8F0">定量評估內在價值與安全邊際 × 質化辨識護城河與管理層 × 跨學科長期持有偉大企業</text>
+</svg>

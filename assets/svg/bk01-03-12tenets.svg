@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+  <rect width="960" height="440" rx="12" fill="#F8FAFC"/>
+  <text x="48" y="40" font-size="18" font-weight="700" fill="#0B1F3A">《巴菲特之道》12 條永恆投資準則檢核矩陣</text>
+  <text x="48" y="62" font-size="12" fill="#64748B">來源：第 3 章（p.4200s 原文直錄架構）｜全資收購與購買普通股共用同一套濾網</text>
+
+  <!-- Quadrant 1: Business -->
+  <rect x="48" y="84" width="420" height="156" rx="10" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="1.5"/>
+  <rect x="48" y="84" width="420" height="36" rx="10" fill="#0B1F3A"/>
+  <rect x="48" y="108" width="420" height="12" fill="#0B1F3A"/>
+  <text x="68" y="107" font-size="13.5" font-weight="700" fill="#FFFFFF">一、商業準則（Business Tenets｜3 條）</text>
+  <circle cx="72" cy="146" r="10" fill="#EFF6FF"/><text x="72" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F3A">1</text>
+  <text x="92" y="150" font-size="12.5" font-weight="600" fill="#0F172A">業務是否簡單易懂？（堅守能力圈）</text>
+  <circle cx="72" cy="182" r="10" fill="#EFF6FF"/><text x="72" y="186" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F3A">2</text>
+  <text x="92" y="186" font-size="12.5" font-weight="600" fill="#0F172A">業務是否具有持續穩定的運營歷史？</text>
+  <circle cx="72" cy="218" r="10" fill="#EFF6FF"/><text x="72" y="222" text-anchor="middle" font-size="11" font-weight="700" fill="#0B1F3A">3</text>
+  <text x="92" y="222" font-size="12.5" font-weight="600" fill="#0F172A">業務是否具有樂觀的長期前景？（特許經營權）</text>
+
+  <!-- Quadrant 2: Management -->
+  <rect x="492" y="84" width="420" height="156" rx="10" fill="#FFFFFF" stroke="#1E3A5F" stroke-width="1.5"/>
+  <rect x="492" y="84" width="420" height="36" rx="10" fill="#1E3A5F"/>
+  <rect x="492" y="108" width="420" height="12" fill="#1E3A5F"/>
+  <text x="512" y="107" font-size="13.5" font-weight="700" fill="#FFFFFF">二、管理準則（Management Tenets｜3 條）</text>
+  <circle cx="516" cy="146" r="10" fill="#EFF6FF"/><text x="516" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A5F">4</text>
+  <text x="536" y="150" font-size="12.5" font-weight="600" fill="#0F172A">管理層是否理性？（資本配置紀律）</text>
+  <circle cx="516" cy="182" r="10" fill="#EFF6FF"/><text x="516" y="186" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A5F">5</text>
+  <text x="536" y="186" font-size="12.5" font-weight="600" fill="#0F172A">管理層對股東是否坦誠？（如實揭露失誤）</text>
+  <circle cx="516" cy="218" r="10" fill="#EFF6FF"/><text x="516" y="222" text-anchor="middle" font-size="11" font-weight="700" fill="#1E3A5F">6</text>
+  <text x="536" y="222" font-size="12.5" font-weight="600" fill="#0F172A">能否抵制「制度慣性」驅使？（不盲從同業）</text>
+
+  <!-- Quadrant 3: Financial -->
+  <rect x="48" y="260" width="420" height="156" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="48" y="260" width="420" height="36" rx="10" fill="#0F766E"/>
+  <rect x="48" y="284" width="420" height="12" fill="#0F766E"/>
+  <text x="68" y="283" font-size="13.5" font-weight="700" fill="#FFFFFF">三、財務準則（Financial Tenets｜4 條）</text>
+  <circle cx="72" cy="316" r="10" fill="#ECFDF5"/><text x="72" y="320" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F766E">7</text>
+  <text x="92" y="320" font-size="12" font-weight="600" fill="#0F172A">關注淨資產收益率 (ROE)，而非單純每股收益</text>
+  <circle cx="72" cy="345" r="10" fill="#ECFDF5"/><text x="72" y="349" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F766E">8</text>
+  <text x="92" y="349" font-size="12" font-weight="600" fill="#0F172A">計算「股東盈餘」，真實反映自由現金流</text>
+  <circle cx="72" cy="374" r="10" fill="#ECFDF5"/><text x="72" y="378" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F766E">9</text>
+  <text x="92" y="378" font-size="12" font-weight="600" fill="#0F172A">尋找利潤率高的公司（定價權與成本紀律）</text>
+  <circle cx="72" cy="403" r="10" fill="#ECFDF5"/><text x="72" y="407" text-anchor="middle" font-size="10" font-weight="700" fill="#0F766E">10</text>
+  <text x="92" y="407" font-size="12" font-weight="600" fill="#0F172A">每留存 1 美元，至少創造 1 美元市場價值</text>
+
+  <!-- Quadrant 4: Value -->
+  <rect x="492" y="260" width="420" height="156" rx="10" fill="#FFFFFF" stroke="#C88A2E" stroke-width="2"/>
+  <rect x="492" y="260" width="420" height="36" rx="10" fill="#C88A2E"/>
+  <rect x="492" y="284" width="420" height="12" fill="#C88A2E"/>
+  <text x="512" y="283" font-size="13.5" font-weight="700" fill="#FFFFFF">四、價值準則（Value Tenets｜2 條）</text>
+  <circle cx="516" cy="328" r="10" fill="#FEF3C7"/><text x="516" y="332" text-anchor="middle" font-size="10" font-weight="700" fill="#92400E">11</text>
+  <text x="536" y="328" font-size="12.5" font-weight="700" fill="#0F172A">公司的內在價值是多少？</text>
+  <text x="536" y="346" font-size="11" fill="#475569">未來現金流以適當貼現率（基準 10%）折現</text>
+  <circle cx="516" cy="380" r="10" fill="#FEF3C7"/><text x="516" y="384" text-anchor="middle" font-size="10" font-weight="700" fill="#92400E">12</text>
+  <text x="536" y="380" font-size="12.5" font-weight="700" fill="#92400E">能否以有「安全邊際」的價格買入？</text>
+  <text x="536" y="398" font-size="11" fill="#475569">折價保護誤判風險，並放大長期報酬空間</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+  <rect width="960" height="400" rx="12" fill="#F8FAFC"/>
+  <text x="48" y="42" font-size="18" font-weight="700" fill="#0B1F3A">五大經典投資案例：從廉價特許經營權演進到消費生態帝國</text>
+  <text x="48" y="64" font-size="12" fill="#64748B">來源：第 4 章｜所有買入決策均圍繞「可預測現金流 × 強大護城河 × 理性資本配置」</text>
+
+  <!-- Timeline line -->
+  <line x1="88" y1="114" x2="872" y2="114" stroke="#CBD5E1" stroke-width="3"/>
+
+  <!-- Case 1 -->
+  <circle cx="132" cy="114" r="16" fill="#0B1F3A"/>
+  <text x="132" y="119" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">1973</text>
+  <rect x="48" y="146" width="168" height="218" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="132" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#0B1F3A">華盛頓郵報</text>
+  <text x="132" y="191" text-anchor="middle" font-size="10.5" font-weight="600" fill="#C88A2E">深度折價 · 媒體特許權</text>
+  <line x1="64" y1="204" x2="200" y2="204" stroke="#E2E8F0"/>
+  <text x="64" y="226" font-size="11" fill="#334155">投入：<tspan font-weight="700">1,060 萬美元</tspan></text>
+  <text x="64" y="246" font-size="11" fill="#334155">當時總市值：8,000 萬</text>
+  <text x="64" y="266" font-size="11" fill="#334155">估計內在價值：</text>
+  <text x="64" y="284" font-size="11.5" font-weight="700" fill="#0F766E">4–5 億美元</text>
+  <text x="64" y="314" font-size="10.5" fill="#64748B">核心：股東盈餘 1,040 萬</text>
+  <text x="64" y="332" font-size="10.5" fill="#64748B">以約 2 折買入優質特許權</text>
+
+  <!-- Case 2 -->
+  <circle cx="306" cy="114" r="16" fill="#1E3A5F"/>
+  <text x="306" y="119" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">1976</text>
+  <rect x="222" y="146" width="168" height="218" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="306" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#1E3A5F">蓋可保險 (GEICO)</text>
+  <text x="306" y="191" text-anchor="middle" font-size="10.5" font-weight="600" fill="#C88A2E">低成本直銷 · 困境反轉</text>
+  <line x1="238" y1="204" x2="374" y2="204" stroke="#E2E8F0"/>
+  <text x="238" y="226" font-size="11" fill="#334155">1976–80 累計投入：</text>
+  <text x="238" y="244" font-size="11.5" font-weight="700" fill="#0F766E">4,700 萬美元</text>
+  <text x="238" y="266" font-size="11" fill="#334155">1980 市值即達 1.05 億</text>
+  <text x="238" y="286" font-size="11" fill="#334155">節省保費 10%–25%</text>
+  <text x="238" y="314" font-size="10.5" fill="#64748B">核心：承保紀律＋浮存金</text>
+  <text x="238" y="332" font-size="10.5" fill="#64748B">長期成本優勢難以複製</text>
+
+  <!-- Case 3 -->
+  <circle cx="480" cy="114" r="16" fill="#0F766E"/>
+  <text x="480" y="119" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">1985</text>
+  <rect x="396" y="146" width="168" height="218" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="480" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#0F766E">首府 / ABC</text>
+  <text x="480" y="191" text-anchor="middle" font-size="10.5" font-weight="600" fill="#C88A2E">頂級管理 · 現金牛併購</text>
+  <line x1="412" y1="204" x2="548" y2="204" stroke="#E2E8F0"/>
+  <text x="412" y="226" font-size="11" fill="#334155">併購總額：35 億美元</text>
+  <text x="412" y="246" font-size="11" fill="#334155">伯克希爾出資：</text>
+  <text x="412" y="264" font-size="11.5" font-weight="700" fill="#0F766E">5.175 億美元</text>
+  <text x="412" y="286" font-size="11" fill="#334155">首府營業利潤率 28%</text>
+  <text x="412" y="314" font-size="10.5" fill="#64748B">核心：10 年平均 ROE 19%</text>
+  <text x="412" y="332" font-size="10.5" fill="#64748B">湯姆·墨菲極致資本紀律</text>
+
+  <!-- Case 4 -->
+  <circle cx="654" cy="114" r="16" fill="#991B1B"/>
+  <text x="654" y="119" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">1988</text>
+  <rect x="570" y="146" width="168" height="218" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="654" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#991B1B">可口可樂</text>
+  <text x="654" y="191" text-anchor="middle" font-size="10.5" font-weight="600" fill="#C88A2E">全球品牌 · 利潤率回升</text>
+  <line x1="586" y1="204" x2="722" y2="204" stroke="#E2E8F0"/>
+  <text x="586" y="226" font-size="11" fill="#334155">1989 持股達 6.3%</text>
+  <text x="586" y="246" font-size="11" fill="#334155">稅前利潤率：</text>
+  <text x="586" y="264" font-size="11.5" font-weight="700" fill="#0F766E">12.9% → 19%</text>
+  <text x="586" y="286" font-size="11" fill="#334155">剝離低 ROE 非核心業務</text>
+  <text x="586" y="314" font-size="10.5" fill="#64748B">核心：戈伊蘇埃塔聚焦主業</text>
+  <text x="586" y="332" font-size="10.5" fill="#64748B">經典「合理價格買偉大」</text>
+
+  <!-- Case 5 -->
+  <circle cx="828" cy="114" r="16" fill="#C88A2E"/>
+  <text x="828" y="119" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">2016</text>
+  <rect x="744" y="146" width="168" height="218" rx="8" fill="#FFFBEB" stroke="#C88A2E" stroke-width="2"/>
+  <text x="828" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#92400E">蘋果公司 (Apple)</text>
+  <text x="828" y="191" text-anchor="middle" font-size="10.5" font-weight="600" fill="#92400E">消費生態 · 回購飛輪</text>
+  <line x1="760" y1="204" x2="896" y2="204" stroke="#FDE68A"/>
+  <text x="760" y="226" font-size="11" fill="#334155">成本：360 億美元</text>
+  <text x="760" y="246" font-size="11" fill="#334155">活躍設備：> 20 億台</text>
+  <text x="760" y="266" font-size="11" fill="#334155">服務毛利：<tspan font-weight="700" fill="#92400E">71%</tspan></text>
+  <text x="760" y="286" font-size="11" fill="#334155">ROE：<tspan font-weight="700" fill="#0F766E">37% → 90%</tspan></text>
+  <text x="760" y="314" font-size="10.5" fill="#78350F">11.5 年回購減股 40%</text>
+  <text x="760" y="332" font-size="10.5" fill="#78350F">5,920 億回購 + 1,400 億股息</text>
+</svg>

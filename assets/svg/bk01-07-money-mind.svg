@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif">
+  <rect width="960" height="390" rx="12" fill="#F8FAFC"/>
+  <text x="48" y="42" font-size="18" font-weight="700" fill="#0B1F3A">金錢心智三重角色：成功投資的核心不在智商，而在心態</text>
+  <text x="48" y="64" font-size="12" fill="#64748B">來源：第 7 章（30 週年全新升級版新增核心章節）｜回應芒格之問：「如此簡單，為何未被廣泛效仿？」</text>
+
+  <!-- Pillar 1: Athlete -->
+  <rect x="48" y="96" width="272" height="204" rx="12" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="1.8"/>
+  <circle cx="184" cy="136" r="24" fill="#0B1F3A"/>
+  <text x="184" y="142" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">運動員</text>
+  <text x="184" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#0B1F3A">過程導向 × 紀律訓練</text>
+  <text x="68" y="210" font-size="11.5" fill="#334155">• 結果導向只盯輸贏，易被情緒擊潰</text>
+  <text x="68" y="232" font-size="11.5" fill="#334155">• 過程導向專注每次正確決策與習慣</text>
+  <text x="68" y="254" font-size="11.5" fill="#334155">• 務實、靈活，持續修正失誤提升勝率</text>
+  <rect x="78" y="268" width="212" height="22" rx="5" fill="#EFF6FF"/>
+  <text x="184" y="283" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0B1F3A">家庭心法：遵守買入檢核表，不追高殺低</text>
+
+  <!-- Pillar 2: Educator -->
+  <rect x="344" y="96" width="272" height="204" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.8"/>
+  <circle cx="480" cy="136" r="24" fill="#0F766E"/>
+  <text x="480" y="142" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">教育家</text>
+  <text x="480" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#0F766E">開放學習 × 坦誠複盤</text>
+  <text x="364" y="210" font-size="11.5" fill="#334155">• 以共享經驗驗證真理，避免盲點</text>
+  <text x="364" y="232" font-size="11.5" fill="#334155">• 每年致股東信誠實記錄錯誤與學習</text>
+  <text x="364" y="254" font-size="11.5" fill="#334155">• 保持「健康心態」，對世界充滿好奇</text>
+  <rect x="374" y="268" width="212" height="22" rx="5" fill="#ECFDF5"/>
+  <text x="480" y="283" text-anchor="middle" font-size="10.5" font-weight="600" fill="#0F766E">家庭心法：建立共讀簡報與投資日誌</text>
+
+  <!-- Pillar 3: Artist -->
+  <rect x="640" y="96" width="272" height="204" rx="12" fill="#FFFFFF" stroke="#C88A2E" stroke-width="1.8"/>
+  <circle cx="776" cy="136" r="24" fill="#C88A2E"/>
+  <text x="776" y="142" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">藝術家</text>
+  <text x="776" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#92400E">長期耐心 × 不受干擾</text>
+  <text x="660" y="210" font-size="11.5" fill="#334155">• 把伯克希爾當畫布，資本是顏料</text>
+  <text x="660" y="232" font-size="11.5" fill="#334155">• 享受複利「過程」，不急於求成</text>
+  <text x="660" y="254" font-size="11.5" fill="#334155">• 排除市場雜訊，理性地「積極不作為」</text>
+  <rect x="670" y="268" width="212" height="22" rx="5" fill="#FEF3C7"/>
+  <text x="776" y="283" text-anchor="middle" font-size="10.5" font-weight="600" fill="#92400E">家庭心法：拉長視角至 10 年以上</text>
+
+  <!-- Bottom summary -->
+  <rect x="48" y="320" width="864" height="50" rx="10" fill="#0B1F3A"/>
+  <text x="480" y="350" text-anchor="middle" font-size="13" font-weight="600" fill="#FDE68A">金錢心智總結：專注排除無關干擾，持續學習並耐心等待好球，讓複利成為家庭最強大的時間盟友</text>
+</svg>

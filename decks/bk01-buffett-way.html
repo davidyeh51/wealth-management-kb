@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BK01《巴菲特之道》｜10 分鐘麥肯錫完整簡報</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body class="deck-body" data-book-id="bk01">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <div class="brand-badge">財</div>
+        <div>
+          <div class="brand-title">BK01《巴菲特之道》・10 分鐘簡報</div>
+          <div class="brand-sub">← 返回財富管理知識庫首頁</div>
+        </div>
+      </a>
+      <div class="topbar-actions" id="auth-status-slot">
+        <button type="button" class="btn btn-primary btn-sm" id="btn-open-login">Google 帳號登入</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="deck-shell">
+    <!-- Toolbar -->
+    <div class="deck-toolbar">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <strong id="slide-counter" style="color:#0B1F3A;font-size:13.5px;">第 1 / 15 頁</strong>
+        <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+        <span id="deck-timer" style="font-variant-numeric:tabular-nums;font-weight:800;color:#92400E;font-size:14px;">10:00</span>
+        <button type="button" class="btn btn-outline btn-sm" id="btn-timer">開始 10 分鐘計時</button>
+        <button type="button" class="btn btn-outline btn-sm" id="btn-bookmark">☆ 收藏本頁</button>
+        <a class="btn btn-navy btn-sm" href="../index.html">回首頁搜尋</a>
+      </div>
+    </div>
+
+    <!-- SLIDE 1: 封面 -->
+    <section class="slide active" id="slide-1">
+      <div class="slide-head" style="padding:36px 36px 30px;">
+        <div class="slide-kicker">BK01 · 30週年全新升級版（2026年5月出版）</div>
+        <h1 class="slide-title" style="font-size:28px;">買股票就是買生意：以企業家思維打造跨越週期的家庭複利</h1>
+      </div>
+      <div class="slide-content">
+        <div class="grid-3" style="margin-bottom:18px;">
+          <div class="card accent">
+            <h4>書籍資訊</h4>
+            <p><strong>《巴菲特之道》</strong>（30週年全新升級版）<br>作者：（美）羅伯特·哈格斯特朗<br>出版社：機械工業出版社</p>
+          </div>
+          <div class="card">
+            <h4>核心問題</h4>
+            <p>市場充斥短期雜訊與情緒波動，家庭投資人如何建立一套<strong>簡單、可複製、跨越 60 年週期</strong>的選股與配置原則？</p>
+          </div>
+          <div class="card navy">
+            <h4>一句話核心主張</h4>
+            <p>放棄預測股價與總體經濟，<strong>以企業主視角在能力圈內以安全邊際買入卓越企業並長期持有。</strong></p>
+          </div>
+        </div>
+        <div class="grid-4">
+          <div class="kpi"><div class="num">12 條</div><div class="lbl">永恆投資準則</div></div>
+          <div class="kpi"><div class="num">5 大</div><div class="lbl">經典案例研究（含蘋果）</div></div>
+          <div class="kpi"><div class="num">60 年</div><div class="lbl">伯克希爾實戰驗證</div></div>
+          <div class="kpi"><div class="num">10 分鐘</div><div class="lbl">15 頁結構化導讀</div></div>
+        </div>
+      </div>
+      <div class="notes-box">
+        <strong>講者備忘稿（三段式提示｜約 40 秒）</strong>
+        <div class="notes-grid">
+          <div class="notes-item"><strong>① 本頁結論：</strong>《巴菲特之道》教我們用「買生意」而不是「猜股價」的方法，建立家庭長期複利。</div>
+          <div class="notes-item"><strong>② 補充說明：</strong>依本書譯者序記載，2025 年 5 月巴菲特宣布提議格雷格·阿貝爾自 2026 年接任 CEO，2025 年 11 月發布謝幕信，本書 30 週年升級版特別新增「蘋果案例」與「金錢心智」章節。</div>
+          <div class="notes-item"><strong>③ 下一頁轉場：</strong>接下來我們先用一頁全書架構圖，看懂這 7 章如何層層堆疊成一套完整系統。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: 全書架構圖 -->
+    <section class="slide" id="slide-2">
+      <div class="slide-head">
+        <div class="slide-kicker">全書架構｜邏輯骨架</div>
+        <h2 class="slide-title">全書由四大模組層層堆疊：導師根基 → 12 條準則 → 五大案例 → 組合與金錢心智</h2>
+      </div>
+      <div class="slide-content">
+        <img class="slide-svg" src="../assets/svg/bk01-01-architecture.svg" alt="巴菲特之道全書邏輯架構圖" />
+        <div class="grid-3">
+          <div class="card"><h4>第 1–2 章｜思想起源</h4><p>從合夥實績出發，整合格雷厄姆、費雪與芒格三位導師的定量與質化智慧。</p></div>
+          <div class="card"><h4>第 3–4 章｜方法與驗證</h4><p>將巴菲特 1966 年以來的年報原則萃取為 12 條準則，並用 5 大經典投資驗證。</p></div>
+          <div class="card accent"><h4>第 5–7 章｜配置與心智</h4><p>說明集中投資、反駁現代金融理論誤區，最後揭示真正的門檻是「金錢心智」。</p></div>
+        </div>
+      </div>
+      <div class="notes-box">
+        <strong>講者備忘稿（約 40 秒）</strong>
+        <div class="notes-grid">
+          <div class="notes-item"><strong>① 本頁結論：</strong>這不是零散的金句合集，而是一套從「哲學→檢核表→實證→心法」的完整作業系統。</div>
+          <div class="notes-item"><strong>② 補充說明：</strong>哈格斯特朗 1984 年在投行培訓時偶然被分配研究伯克希爾，1994 年出版第 1 版，暢銷 30 年。</div>
+          <div class="notes-item"><strong>③ 下一頁轉場：</strong>我們先從第 1 章的真實起點看起：巴菲特如何用 10.5 萬美元起家並大幅超越市場？</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: 第1章 巴菲特合夥實績 -->
+    <section class="slide" id="slide-3">
+      <div class="slide-head">
+        <div class="slide-kicker">第 1 章｜世界上最偉大的投資者</div>
+        <h2 class="slide-title">巴菲特以價值紀律起步，10 年內將合夥資產從 10.5 萬美元推升至逾 5,300 萬美元</h2>
+      </div>
+      <div class="slide-content">
+        <img class="slide-svg" src="../assets/svg/bk01-04-partnership.svg" alt="巴菲特有限合夥公司早期實績對比" />
+        <div class="grid-3">
+          <div class="card"><h4>合夥條款（1956）</h4><p>合夥人先享前 <strong>6%</strong> 收益，超出部分合夥人拿 <strong>75%</strong>、巴菲特拿 25%；未達標則次年補足。</p></div>
+          <div class="card"><h4>決策承諾</h4><p>明確告知合夥人：「<strong>以價值而非人氣為依據</strong>」，絕不從事股市漲跌或經濟週期預測。</p></div>
+          <div class="card accent"><h4>急流勇退（1969）</h4><p>市場投機氣氛濃厚、價值股稀缺時，主動解散合夥並轉向伯克希爾-哈撒韋長期平台。</p></div>
+        </div>
+      </div>
+      <div class="notes-box">
+        <strong>講者備忘稿（約 40 秒）</strong>
+        <div class="notes-grid">
+          <div class="notes-item"><strong>① 本頁結論：</strong>巴菲特的優勢從第一天就來自「反人氣的紀律」，而非預測總經。</div>
+          <div class="notes-item"><strong>② 補充說明：</strong>1963 年美國運通因沙拉油醜聞股價腰斬，巴菲特逆勢投入 1,300 萬美元（佔合夥 25%），兩年漲 3 倍賺 2,000 萬美元。</div>
+          <div class="notes-item"><strong>③ 下一頁轉場：</strong>支撐這份驚人紀律的底層思想，來自第 2 章的三位偉大導師。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: 第2章 三大導師 -->
+    <section class="slide" id="slide-4">
+      <div class="slide-head">
+        <div class="slide-kicker">第 2 章｜沃倫·巴菲特的教育</div>
+        <h2 class="slide-title">三大導師熔鑄巴菲特之道：定量安全邊際 × 質化成長 × 跨學科思維</h2>
+      </div>
+      <div class="slide-content">
+        <img class="slide-svg" src="../assets/svg/bk01-02-mentors.svg" alt="三大投資導師融合模型" />
+        <div class="grid-2">
+          <div class="card"><h4>從「廉價菸蒂」到「偉大企業」的關鍵轉折</h4><p>早期巴菲特嚴格奉行格雷厄姆尋找股價低於資產的廉價股；直到受費雪與芒格啟發，才明白長期複利真正的引擎是<strong>具備持續競爭優勢的偉大企業</strong>。</p></div>
+          <div class="card accent"><h4>對家庭投資的啟示</h4><p>好投資需要兩隻眼睛：一隻眼看財報數字的<strong>安全邊際</strong>，另一隻眼看商業模式與管理層的<strong>長期護城河</strong>。</p></div>
+        </div>
+      </div>
+      <div class="notes-box">
+        <strong>講者備忘稿（約 40 秒）</strong>
+        <div class="notes-grid">
+          <div class="notes-item"><strong>① 本頁結論：</strong>巴菲特不是單一學派的複製品，而是不斷吸納費雪與芒格優點的進化型學習者。</div>
+          <div class="notes-item"><strong>② 補充說明：</strong>書中特別提及父親霍華德·巴菲特是最早影響他獨立思考與誠信原則的人；1959 年巴菲特與芒格相識，1978 年芒格成為伯克希爾副董事長。</div>
+          <div class="notes-item"><strong>③ 下一頁轉場：</strong>把這套融合思想落地成每天可用的工具，就是第 3 章著名的「12 條投資準則」。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: 第3章 12條準則總覽 -->
+    <section class="slide" id="slide-5">
+      <div class="slide-head">
+        <div class="slide-kicker">第 3 章｜以業務為導向的投資（總覽）</div>
+        <h2 class="slide-title">12 條永恆準則將複雜投資轉化為可複製的「買生意檢核表」</h2>
+      </div>
+      <div class="slide-content">
+        <img class="slide-svg" src="../assets/svg/bk01-03-12tenets.svg" alt="巴菲特之道12條投資準則矩陣" />
+        <div class="card navy" style="padding:13px 18px;">
+          <p style="margin:0;"><strong>巴菲特原話：</strong>「投資時，我們將自己視為<strong>企業分析師</strong>，而不是市場分析師、宏觀經濟分析師，甚至不是證券分析師。」</p>
+        </div>
+      </div>
+      <div class="notes-box">
+        <strong>講者備忘稿（約 45 秒）</strong>
+        <div class="notes-grid">
+          <div class="notes-item"><strong>① 本頁結論：</strong>不論全資收購公司或買一張普通股，巴菲特都用這四大類 12 條準則反覆檢核。</div>
+          <div class="notes-item"><strong>② 補充說明：</strong>「制度慣性（Institutional Imperative）」是指企業領導者盲目模仿同業、為擴張而擴張的從眾衝動，是評估管理層的關鍵紅線。</div>
+          <div class="notes-item"><strong>③ 下一頁轉場：</strong>在 12 條準則中，最容易被散戶誤讀的是「財務準則」與「價值準則」，接下來各用一頁拆解。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: 第3章 財務準則 -->
+    <section class="slide" id="slide-6">
+      <div class="slide-head">
+        <div class="slide-kicker">第 3 章｜財務準則深度解析</div>
+        <h2 class="slide-title">別只看每股盈餘 EPS：巴菲特用 ROE、股東盈餘與 1 美元法則衡量真實賺錢力</h2>
+      </div>
+      <div class="slide-content">
+        <div class="grid-2" style="margin-bottom:14px;">
+          <div class="card">
+            <h4>① 關注 ROE，而非單純 EPS 成長</h4>
+            <ul>
+              <li>企業只要靠舉債或留存現金，就能推高 EPS，但不一定創造真實價值。</li>
+              <li>應剔除有價證券未實現波動，尋找<strong>低負債卻能維持高 ROE</strong> 的企業。</li>
+            </ul>
+          </div>
+          <div class="card accent">
+            <h4>② 計算「股東盈餘」= 真實現金流</h4>
+            <p style="font-size:13.5px;margin-bottom:8px;"><strong>公式：</strong>淨利潤 ＋ 折舊與攤銷 － 維持競爭力所需資本支出</p>
+            <p>會計帳面利潤可能被設備汰舊吞噬，只有可自由支配的現金流才屬於股東。</p>
+          </div>
+          <div class="card">
+            <h4>③ 尋找高利潤率公司</h4>
+            <p>高利潤率同時反映兩大護城河：<strong>品牌定價權</strong>（敢漲價不流失客戶）與<strong>極致成本控制</strong>（抵制浪費）。</p>
+          </div>
+          <div class="card navy">
+            <h4>④ 留存收益「1 美元法則」</h4>
+            <p>長期檢視公司：<strong>每留存 1 美元盈餘，至少要為股東創造 1 美元以上的市場價值</strong>；否則應將現金透過股息或回購還給股東。</p>
+          </div>
+        </div>
+      </div>
+      <div class="notes-box">
+        <strong>講者備忘稿（約 40 秒）</strong>
+        <div class="notes-grid">
+          <div class="notes-item"><strong>① 本頁結論：</strong>財務報表要看「現金流品質」和「資本效率」，而不是單看 EPS 數字漂不漂亮。</div>
+          <div class="notes-item"><strong>② 補充說明：</strong>書中強調，巴菲特更偏愛在不依賴高槓桿的情況下維持高 ROE 的生意。</div>
+          <div class="notes-item"><strong>③ 下一頁轉場：</strong>看懂公司多會賺錢後，下一步是判斷「合理價格是多少」——也就是價值準則。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 7: 第3章 價值準則 -->
+    <section class="slide" id="slide-7">
+      <div class="slide-head">
+        <div class="slide-kicker">第 3 章｜價值準則與估值心法</div>
+        <h2 class="slide-title">內在價值是未來現金流折現的合理區間，安全邊際是抵抗誤判的保險絲</h2>
+      </div>
+      <div class="slide-content">
+        <div class="grid-2" style="margin-bottom:14px;">
+          <div class="card">
+            <h4>準則 11：內在價值（DCF 現金流折現）</h4>
+            <p style="margin-bottom:8px;">採用約翰·威廉姆斯定義：任何企業的當前價值，等於其<strong>剩餘壽命期間預期現金流以適當貼現率折現</strong>。</p>
+            <ul>
+              <li>企業現金流越可預測（像債券息票），越容易估值；算不清就不碰。</li>
+              <li>鑑於無風險利率較低，書中建議以股票歷史平均回報率 <strong>10%</strong> 作為機會成本貼現率基準。</li>
+            </ul>
+          </div>
+          <div class="card accent">
+            <h4>準則 12：安全邊際（Margin of Safety）</h4>
+            <p style="margin-bottom:8px;">「內在價值是一個估計值，而非精確的數字。」必須以<strong>顯著低於內在價值的價格買入</strong>。</p>
+            <ul>
+              <li><strong>下檔保護</strong>：即使未來現金流估錯一部分，折價緩衝也能減少本金虧損。</li>
+              <li><strong>上檔放大</strong>：價格向價值回歸的過程，自動創造超額報酬。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card navy" style="padding:12px 18px;">
+          <p style="margin:0;"><strong>破除迷思：</strong>巴菲特認為「<strong>成長與價值是相輔相成的</strong>」——成長始終是計算內在價值公式裡的一個要素，而非對立標籤。</p>
+        </div>
+      </div>
+      <div class="notes-box">
+        <strong>講者備忘稿（約 40 秒）</strong>
+        <div class="notes-grid">
+          <div class="notes-item"><strong>① 本頁結論：</strong>不需要把內在價值算到小數點後兩位，只要確認「明顯便宜」就夠了。</div>
+          <div class="notes-item"><strong>② 補充說明：</strong>書中引用格雷厄姆與塞斯·卡拉曼觀點，華爾街痴迷精確目標價，但價值投資者只需要粗略且安全的區間判斷。</div>
+          <div class="notes-item"><strong>③ 下一頁轉場：</strong>理論講完，接下來第 4 章看巴菲特過去 50 年怎麼在真實戰場上運用這 12 條準則。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 8: 第4章 五大案例總覽 -->
+    <section class="slide" id="slide-8">
+      <div class="slide-head">
+        <div class="slide-kicker">第 4 章｜買入普通股：五個案例研究</div>
+        <h2 class="slide-title">五大經典案例橫跨 50 年，驗證「護城河 × 現金流 × 理性配置」的持續演進</h2>
+      </div>
+      <div class="slide-content">
+        <img class="slide-svg" src="../assets/svg/bk01-05-cases-matrix.svg" alt="五大經典投資案例演進矩陣" />
+        <div class="grid-3">
+          <div class="card"><h4>1970 年代</h4><p>善用市場恐慌與企業危機，以極深安全邊際買入地方特許權與低成本直銷龍頭。</p></div>
+          <div class="card"><h4>1980 年代</h4><p>擁抱頂級管理層與全球消費品牌，重押高利潤率、高 ROE 的現金牛資產。</p></div>
+          <div class="card accent"><h4>2016 至今</h4><p>升級至消費科技生態（蘋果），以生態鎖定力與巨額回購飛輪創造極致複利。</p></div>
+        </div>
+      </div>
+      <div class="notes-box">
+        <strong>講者備忘稿（約 40 秒）</strong>
+        <div class="notes-grid">
+          <div class="notes-item"><strong>① 本頁結論：</strong>時代與產業在變，但巴菲特挑生意的底層準則從 1973 年到今天從未改變。</div>
+          <div class="notes-item"><strong>② 補充說明：</strong>30 週年全新升級版保留了郵報、蓋可、首府/ABC、可口可樂四大經典，並新增最具時代指標性的蘋果公司案例。</div>
+          <div class="notes-item"><strong>③ 下一頁轉場：</strong>我們先快速拆解前四個經典案例的關鍵數據，再單獨看蘋果案例。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 9: 第4章 前四大案例 -->
+    <section class="slide" id="slide-9">
+      <div class="slide-head">
+        <div class="slide-kicker">第 4 章｜經典案例數據對照（1–4）</div>
+        <h2 class="slide-title">從華盛頓郵報到可口可樂：特許經營權與高利潤率是穿越通膨的護城河</h2>
+      </div>
+      <div class="slide-content">
+        <table class="data-table" style="margin-bottom:14px;">
+          <thead>
+            <tr>
+              <th>案例公司（年份）</th>
+              <th>投入與估值關鍵數據（原書直錄）</th>
+              <th>核心護城河／管理亮點</th>
+              <th>對應關鍵準則</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>華盛頓郵報</strong><br><span style="color:#64748B;">1973 年</span></td>
+              <td>買入 <strong>1,062.8 萬美元</strong>（467,150 股，均價 22.75 美元）；總市值僅 <strong>8,000 萬</strong> vs 內在價值 <strong>4–5 億</strong></td>
+              <td>地方媒體特許經營權與經濟商譽；當年股東盈餘 1,040 萬美元</td>
+              <td>深度安全邊際＋特許權</td>
+            </tr>
+            <tr>
+              <td><strong>蓋可保險 GEICO</strong><br><span style="color:#64748B;">1976–1980 年</span></td>
+              <td>累計投入 <strong>4,700 萬美元</strong>；1980 年市值即升至 <strong>1.05 億美元</strong>（+123%）</td>
+              <td>直銷模式較同業節省 <strong>10%–25%</strong> 保費；新執行長傑克·伯恩扭轉虧損</td>
+              <td>成本優勢＋承保紀律</td>
+            </tr>
+            <tr>
+              <td><strong>首府 / ABC</strong><br><span style="color:#64748B;">1985 年</span></td>
+              <td>35 億美元併購案，伯克希爾出資 <strong>5.175 億美元</strong>（172.50 美元/股）</td>
+              <td>首府營業利潤率 <strong>28%</strong>，10 年平均 ROE <strong>19%</strong>；墨菲極致精簡</td>
+              <td>頂級管理層＋現金流</td>
+            </tr>
+            <tr>
+              <td><strong>可口可樂</strong><br><span style="color:#64748B;">1988–1989 年</span></td>
+              <td>1989 年公開持股 <strong>6.3%</strong>；稅前利潤率從 1980 年 <strong>12.9%</strong> 升至 1988 年 <strong>19%</strong></td>
+              <td>戈伊蘇埃塔剝離低 ROE 副業（如葡萄酒業務），聚焦高回報主業</td>
+              <td>全球品牌＋資本配置</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="card accent">
+          <h4>共同規律</h4>
+          <p>這四家企業都不是靠炒作題材，而是擁有<strong>「別人拿走了你的錢也打不敗你」的定價權與成本護城河</strong>，並由理性且坦誠的領導者掌舵。</p>
+        </div>
+      </div>
+      <div class="notes-box">
+        <strong>講者備忘稿（約 40 秒）</strong>
+        <div class="notes-grid">
+          <div class="notes-item"><strong>① 本頁結論：</strong>四筆交易完美詮釋從「折價買入」進化到「與傑出管理者和偉大品牌同行」。</div>
+          <div class="notes-item"><strong>② 補充說明：</strong>例如華盛頓郵報即使以當年長期國債 6.81% 折現 1,040 萬股東盈餘，估值也達 1.5 億美元，近乎當時市值的兩倍。</div>
+          <div class="notes-item"><strong>③ 下一頁轉場：</strong>接著來看本書 30 週年升級版最大的亮點：巴菲特怎麼看「蘋果公司」？</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 10: 第4章 蘋果案例 -->
+    <section class="slide" id="slide-10">
+      <div class="slide-head">
+        <div class="slide-kicker">第 4 章｜30 週年升級版核心案例（5）</div>
+        <h2 class="slide-title">蘋果不是科技股，而是擁有 20 億活躍設備與極致回購飛輪的消費生態帝國</h2>
+      </div>
+      <div class="slide-content">
+        <div class="grid-4" style="margin-bottom:14px;">
+          <div class="kpi"><div class="num">360 億</div><div class="lbl">2018 持股成本（美元）</div></div>
+          <div class="kpi"><div class="num">&gt; 20 億</div><div class="lbl">全球活躍設備安裝基數</div></div>
+          <div class="kpi"><div class="num">71%</div><div class="lbl">服務業務毛利率（約硬體 2 倍）</div></div>
+          <div class="kpi"><div class="num">90%</div><div class="lbl">2020 ROE（2016 為 37%）</div></div>
+        </div>
+        <div class="grid-2">
+          <div class="card">
+            <h4>為何巴菲特避開 IBM 錯誤、重倉蘋果？</h4>
+            <ul>
+              <li>先前投資 IBM 受雲計算（AWS/Azure/GCP）衝擊，現金流失去可預測性。</li>
+              <li>2016 年買進蘋果時，市場只看硬體銷售，<strong>幾乎未給高成長服務業務估值</strong>。</li>
+              <li>2023 年蘋果服務營收逾 <strong>800 億美元</strong>，付費訂閱戶突破 <strong>10 億</strong>，黏著度堪比消費必需品。</li>
+            </ul>
+          </div>
+          <div class="card accent">
+            <h4>庫克的資本配置神蹟：回購減少 40% 股數</h4>
+            <ul>
+              <li>11 年半內累計回購 <strong>106 億股</strong>，流通股數大減 <strong>40%</strong>。</li>
+              <li>合計投入 <strong>5,920 億美元回購 ＋ 1,400 億美元股息</strong>回饋股東。</li>
+              <li>巴菲特幾乎未多花一毛錢，卻因回購讓伯克希爾持股比例自然上升。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="notes-box">
+        <strong>講者備忘稿（約 45 秒）</strong>
+        <div class="notes-grid">
+          <div class="notes-item"><strong>① 本頁結論：</strong>蘋果是「消費特許經營權 × 高毛利訂閱 × 理性股票回購」的三重複利範本。</div>
+          <div class="notes-item"><strong>② 補充說明：</strong>書中引用麥可·莫布森試算：資本回報率遠高於資本成本的公司，即使表面本益比看似不低，仍能持續創造驚人的股東價值。</div>
+          <div class="notes-item"><strong>③ 下一頁轉場：</strong>選對了偉大企業，接下來第 5 章回答一個反直覺的問題：到底該分散買 100 檔，還是集中買少數？</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 11: 第5章 集中投資 -->
+    <section class="slide" id="slide-11">
+      <div class="slide-head">
+        <div class="slide-kicker">第 5 章｜投資組合管理</div>
+        <h2 class="slide-title">集中投資法優於過度分散：3,000 組實證顯示 15 檔精選組合勝率高出 12 倍</h2>
+      </div>
+      <div class="slide-content">
+        <img class="slide-svg" src="../assets/svg/bk01-06-focus-3000.svg" alt="3000個投資組合集中度實證對比" />
+        <div class="grid-3">
+          <div class="card"><h4>大師共識</h4><p>凱恩斯、費雪（不超過 10 家）與芒格皆認為：<strong>過度分散只是對無知的保護</strong>，會稀釋研究深度。</p></div>
+          <div class="card accent"><h4>代價與紀律</h4><p>勝出的 808 個 15 檔組合中，有許多在 10 年裡<strong>有 4–7 年短期跑輸大盤</strong>，須耐得住寂寞。</p></div>
+          <div class="card"><h4>更好的衡量尺</h4><p>少盯短期股價波動，多追蹤企業的「<strong>透視盈餘（Look-Through Earnings）</strong>」與內在價值成長。</p></div>
+        </div>
+      </div>
+      <div class="notes-box">
+        <strong>講者備忘稿（約 40 秒）</strong>
+        <div class="notes-grid">
+          <div class="notes-item"><strong>① 本頁結論：</strong>少數幾筆你真正看懂的高確定投資，比分散在 100 家不太熟的公司更安全且更具爆發力。</div>
+          <div class="notes-item"><strong>② 補充說明：</strong>書中數據：250 檔組僅 63/3000（2.1%）贏過標普 500；15 檔組有 808/3000（26.9%）勝出，最高年化達 26.6%。</div>
+          <div class="notes-item"><strong>③ 下一頁轉場：</strong>那為什麼學術界和華爾街一直勸大家過度分散？第 6 章直擊現代金融理論的盲點。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 12: 第6章 主動管理與有效市場 -->
+    <section class="slide" id="slide-12">
+      <div class="slide-head">
+        <div class="slide-kicker">第 6 章｜主動管理並非無效</div>
+        <h2 class="slide-title">波動不等於風險：現代金融理論錯把「股價起伏」當成「本金永久損失」</h2>
+      </div>
+      <div class="slide-content">
+        <div class="grid-2" style="margin-bottom:14px;">
+          <div class="card">
+            <h4>現代投資組合理論（MPT）的假設</h4>
+            <ul>
+              <li>以<strong>方差／協方差／Beta</strong> 衡量風險，將股價大幅波動等同於高風險。</li>
+              <li>假設市場價格隨時反映一切資訊（有效市場假說 EMH），投資人無法長期勝出。</li>
+              <li>結果：把「減少心理不適」置於「長期最高報酬」之上。</li>
+            </ul>
+          </div>
+          <div class="card accent">
+            <h4>巴菲特的平行宇宙觀點</h4>
+            <ul>
+              <li>真正的風險只有一個：<strong>資本發生永久性的購買力損失</strong>。</li>
+              <li>市場短期受情緒驅動而過度反應，價格起伏反而是撿便宜的好機會。</li>
+              <li>只要耐心等待錯價，<strong>主動的價值選股依然有效</strong>（並非所有人都適合，需搭配心智紀律）。</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card navy" style="padding:12px 18px;">
+          <p style="margin:0;"><strong>家庭思考題：</strong>如果一間好公司的股價下跌 30%，但它的商業護城河與現金流沒有變差，這是「風險」還是「機會」？</p>
+        </div>
+      </div>
+      <div class="notes-box">
+        <strong>講者備忘稿（約 40 秒）</strong>
+        <div class="notes-grid">
+          <div class="notes-item"><strong>① 本頁結論：</strong>學會區分「股價暫時波動」與「企業基本面永久惡化」，就能擺脫追高殺低。</div>
+          <div class="notes-item"><strong>② 補充說明：</strong>書中指出，許多表現優異的集中投資者（如查理·芒格本人）也有 36% 的年度落後大盤，但這完全不妨礙他們取得長期傳奇績效。</div>
+          <div class="notes-item"><strong>③ 下一頁轉場：</strong>既然原則如此簡單明確，為什麼多數人還是做不到？答案就在第 7 章新增的「金錢心智」。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 13: 第7章 金錢心智 -->
+    <section class="slide" id="slide-13">
+      <div class="slide-head">
+        <div class="slide-kicker">第 7 章｜30 週年升級版核心新增</div>
+        <h2 class="slide-title">投資成敗關鍵不在智商而在「金錢心智」：修煉運動員、教育家、藝術家三種角色</h2>
+      </div>
+      <div class="slide-content">
+        <img class="slide-svg" src="../assets/svg/bk01-07-money-mind.svg" alt="金錢心智三重角色" />
+        <div class="card">
+          <h4>回應查理·芒格之問</h4>
+          <p>芒格曾問：伯克希爾的投資風格「如此簡單」，為何卻「未被廣泛效仿」？作者哈格斯特朗的答案是：<strong>因為投資成功需要的，與其說是更多複雜公式，不如說是排除干擾、重視過程與極具耐心的「金錢心智」（Money Mind）。</strong></p>
+        </div>
+      </div>
+      <div class="notes-box">
+        <strong>講者備忘稿（約 40 秒）</strong>
+        <div class="notes-grid">
+          <div class="notes-item"><strong>① 本頁結論：</strong>高智商的人如果缺乏金錢心智，反而容易在市場裡做出極不明智的決策。</div>
+          <div class="notes-item"><strong>② 補充說明：</strong>巴菲特曾告訴作者：有些人智商 120 或 140，但沒有金錢心智仍會做出錯誤的資本配置決定。</div>
+          <div class="notes-item"><strong>③ 下一頁轉場：</strong>最後，我們把全書濃縮成 5 大精華，並給家庭團隊一個今天就能開始做的行動。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 14: 總結與行動 -->
+    <section class="slide" id="slide-14">
+      <div class="slide-head">
+        <div class="slide-kicker">總結與行動｜Family Action Plan</div>
+        <h2 class="slide-title">家庭財富管理 5 大核心結論，以及讀完今天立刻能落地的 1 件事</h2>
+      </div>
+      <div class="slide-content">
+        <div class="grid-2" style="margin-bottom:14px;">
+          <div class="card">
+            <h4>全書 5 大核心精華</h4>
+            <ol style="margin:6px 0 0;padding-left:18px;display:grid;gap:7px;font-size:13px;color:#334155;">
+              <li><strong>視角轉換</strong>：買股票就是買企業的一部分，不做市場預測者。</li>
+              <li><strong>12 條濾網</strong>：從商業、管理、財務、價值四大面向嚴格檢核。</li>
+              <li><strong>現金流為王</strong>：重視 ROE、股東盈餘、高利潤率與 1 美元法則。</li>
+              <li><strong>集中與安全邊際</strong>：只重押真正懂的卓越企業，用折價保護誤判。</li>
+              <li><strong>金錢心智</strong>：以運動員紀律、教育家開放、藝術家耐心穿越週期。</li>
+            </ol>
+          </div>
+          <div class="card accent">
+            <h4>讀完這本書後，家庭立刻能做的一件事</h4>
+            <p style="font-size:14px;font-weight:700;color:#92400E;margin-bottom:8px;">建立家庭「買入前 12 條檢核單」</p>
+            <p style="margin-bottom:8px;">下次考慮買進任何一檔個股或增持現有標的時，先用 5 分鐘寫下答案：</p>
+            <ul>
+              <li>我能用 3 句話向家人講清楚這家公司怎麼賺錢嗎？（<strong>能力圈</strong>）</li>
+              <li>過去 5–10 年它的自由現金流與利潤率是否穩定？</li>
+              <li>它有足夠的<strong>安全邊際</strong>嗎？如果跌 30% 我敢抱 5 年嗎？</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card navy" style="padding:12px 18px;">
+          <p style="margin:0;"><strong>行動原則：</strong>答不出商業準則前 3 條的標的，無論新聞多熱、別人賺多少，都一律放進「太難清單（Too Hard Pile）」。</p>
+        </div>
+      </div>
+      <div class="notes-box">
+        <strong>講者備忘稿（約 40 秒）</strong>
+        <div class="notes-grid">
+          <div class="notes-item"><strong>① 本頁結論：</strong>最好的學習方式，是把書裡的方法變成家庭下一次投資會議的固定檢核表。</div>
+          <div class="notes-item"><strong>② 補充說明：</strong>歡迎使用本頁下方的「家庭共讀筆記」區，把我們目前觀察的標的與疑問記錄下來，雲端共享。</div>
+          <div class="notes-item"><strong>③ 下一頁轉場：</strong>最後一頁提供核心名詞速查詞典，方便日後用首頁搜尋快速查閱。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 15: 附錄與名詞詞典 -->
+    <section class="slide" id="slide-15">
+      <div class="slide-head">
+        <div class="slide-kicker">附錄｜核心名詞速查詞典與延伸導引</div>
+        <h2 class="slide-title">8 個必懂核心術語速查表，支援家庭會議與關鍵字檢索</h2>
+      </div>
+      <div class="slide-content">
+        <div class="grid-2" style="margin-bottom:14px;">
+          <div class="card"><h4>內在價值（Intrinsic Value）</h4><p>企業剩餘壽命期間預期產生現金流折現後的總值；屬於合理估計區間，而非精確單一數字。</p></div>
+          <div class="card"><h4>安全邊際（Margin of Safety）</h4><p>買入價格低於內在價值的折價緩衝區，用來吸收計算誤差與不可預見的經濟衝擊。</p></div>
+          <div class="card"><h4>股東盈餘（Owner Earnings）</h4><p>淨利潤＋折舊攤銷－維持競爭地位所需資本支出，代表真正能流進股東口袋的現金。</p></div>
+          <div class="card"><h4>透視盈餘（Look-Through Earnings）</h4><p>依持股比例計算所投資企業的保留盈餘份額，用於衡量投資組合的真實長期獲利增長。</p></div>
+          <div class="card"><h4>制度慣性（Institutional Imperative）</h4><p>企業管理層盲目效仿同業、抗拒改變方向、非理性併購擴張的組織慣性。</p></div>
+          <div class="card"><h4>市場先生（Mr. Market）</h4><p>格雷厄姆的寓言角色：每天報價、情緒反覆無常；投資人應利用他，而非被他牽著走。</p></div>
+          <div class="card"><h4>能力圈（Circle of Competence）</h4><p>你真正理解其商業模式、護城河與未來現金流的產業範圍；重點在清楚「邊界在哪裡」。</p></div>
+          <div class="card"><h4>金錢心智（Money Mind）</h4><p>結合紀律、開放學習、排除干擾與長期耐心的投資心態，是資本配置成功的決定因素。</p></div>
+        </div>
+        <div class="card" style="background:#F1F5F9;">
+          <h4>資料忠實度聲明與原書附錄導引</h4>
+          <p>本簡報所有數據與觀點皆嚴格取材自《巴菲特之道（30週年全新升級版）》原書文字檔（Ch.1–Ch.7 與譯者序）。如需逐年對照 <strong>1965–2022 伯克希爾與標普 500 業績表（附錄 A）</strong> 及 <strong>1977–2021 普通股持倉明細（附錄 B）</strong>，因 Markdown 擷取檔之表格以圖片頁保存（第 266–307 頁），本簡報不予自行推測補值，建議查閱原書附錄原表。</p>
+        </div>
+      </div>
+      <div class="notes-box">
+        <strong>講者備忘稿（約 30 秒）</strong>
+        <div class="notes-grid">
+          <div class="notes-item"><strong>① 本頁結論：</strong>這 8 個術語是家庭財富討論的共同語言，可隨時用首頁搜尋框回查。</div>
+          <div class="notes-item"><strong>② 補充說明：</strong>未從文字擷取完整之原書附錄表格數據已明確標註，恪守零幻覺原則。</div>
+          <div class="notes-item"><strong>③ 下一頁轉場：</strong>簡報結束！點擊下方按鈕即可寫下本次家庭會議的共讀筆記與行動決議。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide Navigation Footer -->
+    <div class="slide-footer-nav">
+      <button type="button" class="btn btn-outline" id="btn-prev">← 上一頁</button>
+      <div class="dot-strip" id="dot-strip"></div>
+      <button type="button" class="btn btn-navy" id="btn-next">下一頁 →</button>
+    </div>
+
+    <!-- Family Shared Notes Drawer -->
+    <section class="notes-drawer">
+      <h3 style="margin:0 0 6px;font-size:16px;color:#0B1F3A;">家庭團隊共讀筆記（依頁碼關聯）</h3>
+      <p style="margin:0 0 10px;font-size:12.5px;color:#64748B;">登入 Google 帳號並連結 Supabase 後，筆記可跨裝置與家庭成員同步；未登入時暫存於本機瀏覽器。</p>
+      <form id="slide-note-form" style="display:flex;gap:8px;flex-wrap:wrap;">
+        <textarea id="slide-note-input" class="search-input" rows="2" placeholder="記錄本頁啟發、問題或家庭投資討論決議…" style="min-width:260px;"></textarea>
+        <button type="submit" class="btn btn-primary" style="align-self:flex-end;">儲存本頁筆記</button>
+      </form>
+      <div id="slide-notes-list" style="margin-top:12px;"></div>
+    </section>
+  </main>
+
+  <!-- Google Auth Modal -->
+  <div class="modal-backdrop hidden" id="auth-modal">
+    <div class="modal-card">
+      <h3>Google 帳號登入</h3>
+      <p>登入後可跨裝置同步家庭共讀筆記與重點書籤。管理者：<strong>davidyeh51@gmail.com</strong>。</p>
+      <div id="gis-button-wrap" style="min-height:46px;display:flex;justify-content:center;margin:14px 0;"></div>
+      <div style="text-align:center;margin:10px 0;">
+        <button type="button" class="btn btn-outline btn-sm" onclick="window.WMKB_AUTH.signInWithSupabaseOAuth()">
+          改用 Supabase Google OAuth 登入
+        </button>
+      </div>
+      <div style="display:flex;justify-content:flex-end;margin-top:14px;">
+        <button type="button" class="btn btn-outline btn-sm" onclick="window.WMKB_AUTH.closeAuthModal()">關閉</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    BK01《巴菲特之道》｜財富管理知識庫（wealth-management-kb）｜可用鍵盤 ← / → 翻頁
+  </footer>
+
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/auth.js"></script>
+  <script src="../assets/js/deck.js"></script>
+</body>
+</html>
