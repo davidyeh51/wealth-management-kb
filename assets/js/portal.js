@@ -14,9 +14,23 @@
     bindSearch();
     bindAdminActions();
 
+    window.addEventListener("wmkb:bootstrapped", (e) => {
+      const payload = e.detail;
+      if (payload?.books?.length) {
+        allBooks = payload.books;
+        renderCategories();
+        renderBooks();
+        updateStats();
+      }
+      if (payload?.members?.length) {
+        renderMembersTable(payload.members);
+      }
+    });
     window.addEventListener("wmkb:auth-changed", () => {
-      syncBooksFromSupabase();
-      loadMembersForAdmin();
+      if (window.WMKB_AUTH.getUser()) {
+        syncBooksFromSupabase();
+        loadMembersForAdmin();
+      }
     });
     if (window.WMKB_AUTH.getUser()) {
       syncBooksFromSupabase();
@@ -203,6 +217,23 @@
     return window.WMKB_AUTH.escapeHtml(s);
   }
 
+  function renderMembersTable(data) {
+    const tbody = document.getElementById("admin-members-tbody");
+    if (!tbody) return;
+    tbody.innerHTML = (data || [])
+      .map(
+        (m) => `
+        <tr>
+          <td>${escapeHtml(m.email)}</td>
+          <td>${escapeHtml(m.name)}</td>
+          <td><span class="role-badge ${m.role === "admin" ? "admin" : ""}">${m.role === "admin" ? "管理者" : "使用者"}</span></td>
+          <td>${m.active ? "啟用" : "停用"}</td>
+        </tr>
+      `
+      )
+      .join("");
+  }
+
   async function loadMembersForAdmin() {
     if (!window.WMKB_AUTH.isAdmin()) return;
     const tbody = document.getElementById("admin-members-tbody");
@@ -217,18 +248,7 @@
         tbody.innerHTML = `<tr><td colspan="4" style="color:#64748B;">尚未連線或尚未執行 schema.sql（${escapeHtml(error.message)}）。預設管理者：davidyeh51@gmail.com</td></tr>`;
         return;
       }
-      tbody.innerHTML = (data || [])
-        .map(
-          (m) => `
-          <tr>
-            <td>${escapeHtml(m.email)}</td>
-            <td>${escapeHtml(m.name)}</td>
-            <td><span class="role-badge ${m.role === "admin" ? "admin" : ""}">${m.role === "admin" ? "管理者" : "使用者"}</span></td>
-            <td>${m.active ? "啟用" : "停用"}</td>
-          </tr>
-        `
-        )
-        .join("");
+      renderMembersTable(data);
     } catch (_e) {}
   }
 
