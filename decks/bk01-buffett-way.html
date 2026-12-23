@@ -561,10 +561,11 @@
     <div class="modal-card">
       <h3>Google 帳號登入</h3>
       <p>登入後可跨裝置同步家庭共讀筆記與重點書籤。管理者：<strong>davidyeh51@gmail.com</strong>。</p>
+      <div id="auth-feedback-msg" class="hidden" style="font-size:12.5px;padding:8px 12px;border-radius:8px;border:1px solid transparent;margin:10px 0;"></div>
       <div id="gis-button-wrap" style="min-height:46px;display:flex;justify-content:center;margin:14px 0;"></div>
       <div style="text-align:center;margin:10px 0;">
-        <button type="button" class="btn btn-outline btn-sm" onclick="window.WMKB_AUTH.signInWithSupabaseOAuth()">
-          改用 Supabase Google OAuth 登入
+        <button type="button" class="btn btn-navy btn-sm" onclick="window.WMKB_AUTH.signInWithSupabaseOAuth()">
+          使用 Google 帳號登入（OAuth 備援）
         </button>
       </div>
       <div style="display:flex;justify-content:flex-end;margin-top:14px;">
